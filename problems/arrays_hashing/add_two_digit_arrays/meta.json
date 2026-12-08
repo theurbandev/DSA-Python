@@ -1,0 +1,11 @@
+{
+  "title": "Add Two Digit Arrays",
+  "difficulty": "Easy",
+  "topic": "Arrays & Hashing",
+  "order": 2,
+  "tags": [
+    "array",
+    "math",
+    "two pointers"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "method": "hasDuplicate",
+  "params": [
+    "nums"
+  ],
+  "compare": "exact",
+  "cases": [
+    {
+      "input": {
+        "nums": [
+          1,
+          2,
+          3,
+          3
+        ]
+      },
+      "expected": true
+    },
+    {
+      "input": {
+        "nums": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "nums": []
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "nums": [
+          1
+        ]
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "nums": [
+          1,
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "input": {
+        "nums": [
+          3,
+          1,
+          4,
+          1,
+          5
+        ]
+      },
+      "expected": true
+    },
+    {
+      "input": {
+        "nums": [
+          -1,
+          0,
+          1,
+          -1
+        ]
+      },
+      "expected": true
+    }
+  ]
+}
