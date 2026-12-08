@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DSA Practice</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.21/lib/codemirror.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">DSA Practice</a>
+    <div class="progress-summary" id="progress-summary"></div>
+    <span class="runtime-status" id="runtime-status">Loading Python…</span>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Problems">
+      <input type="search" id="filter" placeholder="Filter problems" aria-label="Filter problems">
+      <div id="problem-list"></div>
+    </nav>
+
+    <main id="main">
+      <section class="home" id="home">
+        <h1>Pick a problem</h1>
+        <p>Choose a problem on the left. Write your solution in the editor and press <kbd>Run tests</kbd> (or <kbd>Ctrl/⌘ + Enter</kbd>). Your code and progress are saved in this browser.</p>
+        <div id="home-stats"></div>
+      </section>
+
+      <section class="workspace" id="workspace" hidden>
+        <div class="pane left-pane">
+          <div class="tabs" role="tablist">
+            <button role="tab" data-tab="description" class="active">Description</button>
+            <button role="tab" data-tab="solution">Solution</button>
+          </div>
+          <div class="tab-body" id="tab-description">
+            <h1 id="p-title"></h1>
+            <div class="meta-row" id="p-meta"></div>
+            <div class="markdown" id="p-description"></div>
+          </div>
+          <div class="tab-body" id="tab-solution" hidden>
+            <div id="solution-locked" class="locked">
+              <p>Try it yourself first. Peeking is fine, but it's noted on the problem.</p>
+              <button id="reveal-btn" class="btn">Reveal solution</button>
+            </div>
+            <div id="solution-body" hidden>
+              <div class="markdown" id="p-explanation"></div>
+              <pre class="code-block" id="p-solution"></pre>
+              <button id="copy-solution" class="btn subtle">Load into editor</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pane right-pane">
+          <div class="editor-toolbar">
+            <span class="lang">Python 3</span>
+            <div class="spacer"></div>
+            <button id="reset-btn" class="btn subtle" title="Replace your code with the starter code">Reset</button>
+            <button id="run-btn" class="btn primary" disabled>Run tests</button>
+          </div>
+          <div id="editor"></div>
+          <div class="results" id="results">
+            <p class="muted">Run your code to see test results.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.21/lib/codemirror.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.21/mode/python/python.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.21/addon/edit/matchbrackets.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.21/addon/edit/closebrackets.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@18.4.0/lib/marked.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
