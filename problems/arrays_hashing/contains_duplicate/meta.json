@@ -1,0 +1,10 @@
+{
+  "title": "Contains Duplicate",
+  "difficulty": "Easy",
+  "topic": "Arrays & Hashing",
+  "order": 3,
+  "tags": [
+    "array",
+    "hash set"
+  ]
+}

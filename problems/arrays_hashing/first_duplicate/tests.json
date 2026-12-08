@@ -1,0 +1,90 @@
+{
+  "method": "firstDuplicate",
+  "params": [
+    "nums"
+  ],
+  "compare": "exact",
+  "cases": [
+    {
+      "input": {
+        "nums": [
+          2,
+          1,
+          3,
+          5,
+          3,
+          2
+        ]
+      },
+      "expected": 3
+    },
+    {
+      "input": {
+        "nums": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "expected": -1
+    },
+    {
+      "input": {
+        "nums": [
+          1,
+          2,
+          3,
+          4,
+          4
+        ]
+      },
+      "expected": 4
+    },
+    {
+      "input": {
+        "nums": [
+          2,
+          1,
+          3,
+          1,
+          2
+        ]
+      },
+      "expected": 1
+    },
+    {
+      "input": {
+        "nums": []
+      },
+      "expected": -1
+    },
+    {
+      "input": {
+        "nums": [
+          7
+        ]
+      },
+      "expected": -1
+    },
+    {
+      "input": {
+        "nums": [
+          5,
+          5
+        ]
+      },
+      "expected": 5
+    },
+    {
+      "input": {
+        "nums": [
+          -2,
+          0,
+          -2
+        ]
+      },
+      "expected": -2
+    }
+  ]
+}

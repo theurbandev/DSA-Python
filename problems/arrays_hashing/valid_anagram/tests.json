@@ -1,0 +1,66 @@
+{
+  "method": "isAnagram",
+  "params": [
+    "s",
+    "t"
+  ],
+  "compare": "exact",
+  "cases": [
+    {
+      "input": {
+        "s": "racecar",
+        "t": "carrace"
+      },
+      "expected": true
+    },
+    {
+      "input": {
+        "s": "jar",
+        "t": "jam"
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "s": "aab",
+        "t": "abb"
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "s": "",
+        "t": ""
+      },
+      "expected": true
+    },
+    {
+      "input": {
+        "s": "a",
+        "t": "ab"
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "s": "anagram",
+        "t": "nagaram"
+      },
+      "expected": true
+    },
+    {
+      "input": {
+        "s": "rat",
+        "t": "car"
+      },
+      "expected": false
+    },
+    {
+      "input": {
+        "s": "aacc",
+        "t": "ccac"
+      },
+      "expected": false
+    }
+  ]
+}
